@@ -1,0 +1,11 @@
+TrueGram Web — branding modification
+
+This archive is based on the Telegram Web A source tree supplied by the user.
+The visible app name and selected user-facing branding strings were changed to TrueGram.
+Telegram protocol identifiers, API endpoints, SDK symbols, and technical references were
+intentionally preserved because changing them would break compatibility with Telegram's
+network protocol and services.
+
+The upstream LICENSE and notices are retained. This is a modified GPL-3.0-or-later
+project; if you distribute it, comply with the license, including providing corresponding
+source and marking your changes.
